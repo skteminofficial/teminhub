@@ -1,14 +1,14 @@
-const CACHE_VERSION = 'temin-hub-v4.3.54';
+const CACHE_VERSION = 'temin-hub-v4.3.55';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
   './offline.html',
   './assets/logo-skas.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable-512.png',
-  './icons/apple-touch-icon.png'
+  './icons/temin-ungu-192.png',
+  './icons/temin-ungu-512.png',
+  './icons/temin-ungu-maskable-512.png',
+  './icons/temin-ungu-apple-180.png'
 ];
 
 self.addEventListener('install', event => {

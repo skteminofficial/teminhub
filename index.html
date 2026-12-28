@@ -448,20 +448,10 @@
                     <span class="mt-3.5 block text-sm font-extrabold text-slate-800">SK@S</span>
                     <span class="mt-1 block text-[11px] text-slate-500">SKPM Kualiti @Sekolah</span>
                 </a>
-                <a href="https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbyP8Y6EVMbK_YRydgVwiUqvNY_AuoqMPkDa11BHTDREQ6wPht8au9EKORQvb2aApyFrlg/exec" target="_blank" rel="noopener noreferrer" class="hub-tile rounded-3xl p-5 text-center">
-                    <span class="icon-3d icon-3d-fuchsia mx-auto w-14 h-14 text-xl"><i class="fas fa-graduation-cap"></i></span>
-                    <span class="mt-3.5 block text-sm font-extrabold text-slate-800">DATA HAC 2026</span>
-                    <span class="mt-1 block text-[11px] text-slate-500">Maklumat HAC sekolah</span>
-                </a>
                 <a href="https://skteminofficial.github.io/PBD/" target="_blank" rel="noopener noreferrer" class="hub-tile rounded-3xl p-5 text-center">
                     <span class="icon-3d icon-3d-amber mx-auto w-14 h-14 text-xl"><i class="fas fa-chart-column"></i></span>
                     <span class="mt-3.5 block text-sm font-extrabold text-slate-800">SAP-TEMIN</span>
                     <span class="mt-1 block text-[11px] leading-relaxed text-slate-500">Sistem Analisis Peperiksaan dan Pentaksiran</span>
-                </a>
-                <a href="https://skteminofficial.github.io/temin-ai-studio/" target="_blank" rel="noopener noreferrer" class="hub-tile rounded-3xl p-5 text-center">
-                    <span class="icon-3d icon-3d-violet mx-auto w-14 h-14 text-xl"><i class="fas fa-wand-magic-sparkles"></i></span>
-                    <span class="mt-3.5 block text-sm font-extrabold text-slate-800">TEMIN AI Studio</span>
-                    <span class="mt-1 block text-[11px] text-slate-500">Alatan AI untuk guru</span>
                 </a>
                 <div id="teacherCurrentAppsGrid" class="contents"></div>
             </div>
@@ -1180,7 +1170,7 @@
     <footer class="temin-footer mt-16 text-purple-100 px-4 py-10 text-center border-t border-white/5">
         <div class="max-w-4xl mx-auto">
             <img src="logo-sk-temin.png" alt="" aria-hidden="true" class="w-12 h-12 object-contain mx-auto opacity-90">
-                <p class="mt-3 text-white text-base font-extrabold font-title tracking-wide">TEMIN HUB v4.3.56 PWA</p>
+                <p class="mt-3 text-white text-base font-extrabold font-title tracking-wide">TEMIN HUB v4.3.58 PWA</p>
             <p class="mt-1.5 text-xs text-sktYellow font-semibold">&copy; SK Temin | Unit ICT</p>
             <div class="mx-auto mt-5 max-w-sm rounded-2xl border border-white/10 bg-white/5 px-4 py-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[10px] md:text-xs text-purple-100">
                 <span class="inline-flex items-center gap-1.5"><i class="fas fa-eye text-sktYellow"></i>Hari Ini: <strong id="visitToday" class="text-white">—</strong></span>
@@ -1221,6 +1211,7 @@
         // Tampal URL Web App daripada AppsScript-PAJSK selepas deployment.
         const PAJSK_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxVuNvJtVFh_sjVAPvChtmDjaofM15D063V6iKQQ3aSbwJw9c_ZZ_1OwY7E7c0e7U3D/exec";
         const PAJSK_PARENT_URL = "https://skteminofficial.github.io/pajsk/";
+        const PAJSK_TEACHER_URL = "https://skteminofficial.github.io/pajsk/guru.html";
         
         let currentMultipleMatches = [];
         let isAdminAuthenticated = false; // Status log masuk keselamatan admin
@@ -1229,7 +1220,7 @@
 
         function openPajsk(view) {
             const teacherView = view === 'bulk' || view === 'dashboard';
-            const targetUrl = teacherView ? PAJSK_PARENT_URL + '?menu=guru&view=' + encodeURIComponent(view) + '&v=19' : PAJSK_PARENT_URL + '?v=19';
+            const targetUrl = teacherView ? PAJSK_TEACHER_URL : PAJSK_PARENT_URL + '?v=19';
             const opened = window.open(targetUrl, '_blank', 'noopener,noreferrer');
             if (!opened) window.location.href = targetUrl;
         }

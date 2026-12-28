@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'temin-hub-v4.3.58';
+const CACHE_VERSION = 'temin-hub-v4.3.59';
 const APP_SHELL = [
   './',
   './index.html',
